@@ -1,7 +1,7 @@
 package encoding
 
 import (
-	"github.com/Yandex-Practicum/final-project-encoding-go/models"
+	"sourcecraft.dev/practicum/final-project-encoding-go/models"
 )
 
 // JSONData тип для перекодирования из JSON в YAML

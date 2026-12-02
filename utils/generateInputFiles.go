@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/Yandex-Practicum/final-project-encoding-go/models"
+	"sourcecraft.dev/practicum/final-project-encoding-go/models"
 	"gopkg.in/yaml.v3"
 )
 

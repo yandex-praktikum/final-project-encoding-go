@@ -3,8 +3,8 @@ package main
 import (
 	"fmt"
 
-	"github.com/Yandex-Practicum/final-project-encoding-go/encoding"
-	"github.com/Yandex-Practicum/final-project-encoding-go/utils"
+	"sourcecraft.dev/practicum/final-project-encoding-go/encoding"
+	"sourcecraft.dev/practicum/final-project-encoding-go/utils"
 )
 
 func Encode(data encoding.MyEncoder) error {
